@@ -21,5 +21,5 @@ An offline-first scientific laboratory companion built with Flutter and Dart for
 ## Getting Started
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/Dannytech04/chemistry-lab-calculator.git](https://github.com/Dannytech04/chemistry-lab-calculator.git)
+   git clone [https://github.com/Dannytech04/chemistry-lab-calculator.git](https://github.com/DIZZZYx09/chemistry-lab-calculator.git)
    cd chemistry-lab-calculator
